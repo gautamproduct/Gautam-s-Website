@@ -100,7 +100,7 @@
    "mainEntity": {
     "@id": "https://kumargautam.com/#person"
    },
-   "dateModified": "2026-11-16",
+   "dateModified": "2026-11-29",
    "about": {
     "@id": "https://kumargautam.com/#person"
    }
@@ -531,6 +531,7 @@
     }
    ]
   },
+  {"@type": "VideoObject", "name": "What to do after 12th in 2027: career options after Class 12", "description": "Career options after Class 12 for 2027: engineering, medical, management, commerce, law, design and more. Hosted by Gautam Kumar on College and Careers.", "thumbnailUrl": "https://i.ytimg.com/vi/zvZCmIg0LaU/hqdefault.jpg", "uploadDate": "2026-11-29T02:03:24-08:00", "duration": "PT13M38S", "contentUrl": "https://www.youtube.com/watch?v=zvZCmIg0LaU", "embedUrl": "https://www.youtube.com/embed/zvZCmIg0LaU", "creator": {"@id": "https://kumargautam.com/#person"}},
   {
    "@type": "VideoObject",
    "name": "Meet Pi Lens App: PYQs and notes on any YouTube video",
@@ -929,7 +930,11 @@
   .video { display: grid; grid-template-columns: 168px minmax(0,1fr); gap: 16px; align-items: center; background: #fff; border: 1px solid var(--border-strong); border-radius: 16px; padding: 10px; transition: transform .2s, box-shadow .2s; }
   .video:hover { transform: translateY(-2px); box-shadow: 0 10px 26px #5a55501a; }
   .video-thumb { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: var(--cream-dark); }
-  .video-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  #ccVideos .video:first-child{grid-template-columns:1fr;gap:12px;padding:12px;border:2px solid #ff0033;background:linear-gradient(180deg,#fff,#fff4f5);box-shadow:0 12px 30px #ff003322}
+#ccVideos .video:first-child b{font-size:17px;font-weight:650}
+#ccVideos .video:first-child .video-thumb::after{width:54px;height:38px;border-radius:10px;background-size:24px}
+#ccVideos .video:first-child span::before{content:"Latest video · ";color:#d6002a;font-weight:650}
+.video-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .video-thumb::after { content: ""; position: absolute; inset: 0; margin: auto; width: 34px; height: 24px; border-radius: 7px; background: #ff0033 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='white'/%3E%3C/svg%3E") center / 16px no-repeat; opacity: .92; }
   .video b { display: block; font-size: 14px; font-weight: 500; color: var(--text); line-height: 1.4; }
   .video span { font-size: 12.5px; color: var(--text-faint); }
@@ -1848,7 +1853,7 @@
           <p class="creator-note">I started College and Careers to help students pick colleges and careers that excite them, and understand colleges beyond their cutoffs.</p>
           <div class="videos" id="ccVideos">
   <a class="video reveal" href="https://www.youtube.com/watch?v=zvZCmIg0LaU" target="_blank" rel="noopener">
-    <div class="video-thumb"><img src="https://i.ytimg.com/vi/zvZCmIg0LaU/mqdefault.jpg" alt="What to do after 12th in 2027: career options after Class 12" loading="lazy" decoding="async"></div>
+    <div class="video-thumb"><img src="https://i.ytimg.com/vi/zvZCmIg0LaU/hqdefault.jpg" alt="What to do after 12th in 2027: career options after Class 12" loading="lazy" decoding="async"></div>
     <div><b>What to do after 12th in 2027: career options after Class 12</b><span>College and Careers · Hosted by me</span></div></a>
   <a class="video reveal" href="https://www.youtube.com/watch?v=FHJHtZjp5ds" target="_blank" rel="noopener">
     <div class="video-thumb"><img src="https://i.ytimg.com/vi/FHJHtZjp5ds/mqdefault.jpg" alt="Career options after 12th Science: should you do engineering?" loading="lazy" decoding="async"></div>
@@ -2201,14 +2206,14 @@ $('filters').addEventListener('click', e => {
 $('series').innerHTML = SERIES.map(([id, branch, iit, col]) => {
   const [c] = C[col];
   return `<a class="yt-card" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener" style="--c:${c}">
-    <div class="yt-thumb"><img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt="Know Your Branch: ${branch} at ${iit}, hosted by Gautam Kumar" loading="lazy" decoding="async"><span class="yt-play"></span></div>
+    <div class="yt-thumb"><img src="https://i.ytimg.com/vi/${id}/${list === CC_VIDEOS && i === 0 ? 'hqdefault' : 'mqdefault'}.jpg" alt="Know Your Branch: ${branch} at ${iit}, hosted by Gautam Kumar" loading="lazy" decoding="async"><span class="yt-play"></span></div>
     <span class="yt-iit">${iit}</span><b>${branch}</b></a>`;
 }).join('');
 document.querySelectorAll('.series-nav button').forEach(btn => btn.addEventListener('click', () =>
   $('series').scrollBy({ left: +btn.dataset.d * 300, behavior: 'smooth' })));
 
 // Videos
-const videoRows = list => list.map(([id, title, meta]) => `
+const videoRows = list => list.map(([id, title, meta], i) => `
   <a class="video" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">
     <div class="video-thumb"><img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt="${esc(title)}" loading="lazy" decoding="async"></div>
     <div><b>${esc(title)}</b><span>${esc(meta)}</span></div></a>`).join('');
