@@ -2206,7 +2206,7 @@ $('filters').addEventListener('click', e => {
 $('series').innerHTML = SERIES.map(([id, branch, iit, col]) => {
   const [c] = C[col];
   return `<a class="yt-card" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener" style="--c:${c}">
-    <div class="yt-thumb"><img src="https://i.ytimg.com/vi/${id}/${list === CC_VIDEOS && i === 0 ? 'hqdefault' : 'mqdefault'}.jpg" alt="Know Your Branch: ${branch} at ${iit}, hosted by Gautam Kumar" loading="lazy" decoding="async"><span class="yt-play"></span></div>
+    <div class="yt-thumb"><img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt="Know Your Branch: ${branch} at ${iit}, hosted by Gautam Kumar" loading="lazy" decoding="async"><span class="yt-play"></span></div>
     <span class="yt-iit">${iit}</span><b>${branch}</b></a>`;
 }).join('');
 document.querySelectorAll('.series-nav button').forEach(btn => btn.addEventListener('click', () =>
@@ -2215,7 +2215,7 @@ document.querySelectorAll('.series-nav button').forEach(btn => btn.addEventListe
 // Videos
 const videoRows = list => list.map(([id, title, meta], i) => `
   <a class="video" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">
-    <div class="video-thumb"><img src="https://i.ytimg.com/vi/${id}/mqdefault.jpg" alt="${esc(title)}" loading="lazy" decoding="async"></div>
+    <div class="video-thumb"><img src="https://i.ytimg.com/vi/${id}/${list === CC_VIDEOS && i === 0 ? 'hqdefault' : 'mqdefault'}.jpg" alt="${esc(title)}" loading="lazy" decoding="async"></div>
     <div><b>${esc(title)}</b><span>${esc(meta)}</span></div></a>`).join('');
 $('videos').innerHTML = videoRows(VIDEOS);
 $('ccVideos').innerHTML = videoRows(CC_VIDEOS);
