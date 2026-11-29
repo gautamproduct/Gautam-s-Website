@@ -17,3 +17,6 @@ footer.gk a{display:inline;padding:0}
 .gk .foot-logo{font-family:'Instrument Serif','Instrument Serif Fallback',Georgia,serif;font-size:18px;color:#ffffff8c;text-decoration:none}
 .gk .foot small{font-size:12.5px;color:#ffffff73}
 @media(max-width:800px){.gk .fz{grid-template-columns:1fr;gap:32px}.gk .fz-cols{grid-template-columns:1fr 1fr}}
+
+.foot-logo{display:inline-block;padding:8px 0}.foot small[style*="font-size:10px"]{font-size:12px!important}
+.top .bar a{padding-top:7px;padding-bottom:7px}

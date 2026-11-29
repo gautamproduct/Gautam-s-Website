@@ -750,6 +750,15 @@
   /* motion budget: no ambient particles, tilt or cursor glow */
   .petals,.dust,.confetti,.firefly,#fireflies,.cursor-glow{display:none!important}
   .tilt,.jharokha .frame{transform:none!important}
+  /* Phone readability + tap targets + swipeable reels */
+  @media(max-width:640px){
+    .stat span,.ch-when,.mt i,.tk em{font-size:12.5px}
+    .ch-site{display:inline-block;padding:7px 0}
+    .pm-co{padding-top:8px;padding-bottom:8px}
+    .reel-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;justify-content:flex-start;padding-bottom:6px;scrollbar-width:none}
+    .reel-grid::-webkit-scrollbar{display:none}
+    .reel-grid>.yt-card{flex:0 0 62%;scroll-snap-align:center}
+  }
 </style>
   <script data-goatcounter="https://kumargautam.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <script src="/assets/analytics.js" defer></script>
