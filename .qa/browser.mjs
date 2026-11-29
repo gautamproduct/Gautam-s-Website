@@ -66,9 +66,10 @@ await Promise.all(VIEWPORTS.map(async (vp) => {
       for (const el of [...document.querySelectorAll('.reveal')].filter(isHidden)) {
         el.scrollIntoView({ block: 'center', inline: 'nearest' });
         if (window.lenis) window.lenis.scrollTo(el, { immediate: true, offset: -innerHeight / 3 });
-        await new Promise((r) => setTimeout(r, 900));
+        await new Promise((r) => setTimeout(r, 1000));
         const b = el.getBoundingClientRect();
         if (b.left < -2 || b.right > innerWidth + 2) continue; // partly off-screen in a carousel
+        if (isHidden(el)) { window.scrollBy(0, 2); await new Promise((r) => setTimeout(r, 1200)); }
         if (isHidden(el)) left.push(el.className);
       }
       return left;
