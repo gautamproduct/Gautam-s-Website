@@ -1,0 +1,25 @@
+name: Site QA
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: .qa
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npx playwright-core install --with-deps chromium
+      - name: Static checks (scripts, JSON-LD, tags, links, SEO basics)
+        run: node static.mjs
+      - name: Browser checks (every page, phone + desktop)
+        run: node browser.mjs
+        env:
+          CI: "1"

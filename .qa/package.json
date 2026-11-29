@@ -1,0 +1,1 @@
+{"name":"site-qa","private":true,"type":"module","scripts":{"static":"node static.mjs","browser":"node browser.mjs","all":"node static.mjs && node browser.mjs"},"devDependencies":{"playwright-core":"1.49.1"}}
