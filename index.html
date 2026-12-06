@@ -1276,7 +1276,7 @@
   /* button sheen */
   .btn-hero { position: relative; overflow: hidden; }
   .btn-hero::after { content: ""; position: absolute; top: 0; bottom: 0; width: 40%; left: -60%; background: linear-gradient(100deg, transparent, #ffffff73, transparent); transform: skewX(-20deg); animation: sheen 4.5s ease-in-out 2.4s infinite; }
-  @keyframes sheen { 0%, 70% { left: -60%; } 100% { left: 130%; } }
+  @keyframes sheen { 0%, 70% { transform: translateX(0) skewX(-20deg); } 100% { transform: translateX(475%) skewX(-20deg); } }
 
   /* Built at */
   .hero-worked { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; margin-top: 22px; }
@@ -1623,9 +1623,10 @@
     </h1>
     <p class="hero-sub"><span class="pm-line">Product Manager at <a class="pm-co" href="https://www.pw.live/" target="_blank" rel="noopener" title="Visit PhysicsWallah"><img src="assets/logos/pw.png" alt="PhysicsWallah logo">PhysicsWallah</a>.</span>
       <span class="rot" id="rot" aria-live="polite">
-        <span class="rot-item on"><img src="assets/logos/pilens.png" alt="">Took Pi Lens App from 0 → 500K downloads</span>
+        <!-- The longest line goes first: a bigger line appearing later would count as a new "main content" paint and make the page look slow to load (LCP). -->
+        <span class="rot-item on"><img src="assets/logos/marks.png" alt="">Scaled the MARKS app to 100K+ downloads at 4.8★</span>
+        <span class="rot-item"><img loading="lazy" decoding="async" src="assets/logos/pilens.png" alt="">Took Pi Lens App from 0 → 500K downloads</span>
         <span class="rot-item"><img loading="lazy" decoding="async" src="assets/logos/pw.png" alt="">Growing PW Test Series with product-led growth</span>
-        <span class="rot-item"><img loading="lazy" decoding="async" src="assets/logos/marks.png" alt="">Scaled the MARKS app to 100K+ downloads at 4.8★</span>
         <span class="rot-item"><span class="rot-emoji" style="background:linear-gradient(160deg,#ffb563,#ee7d2b)"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></span>Ships side projects on weekends</span>
       </span></p>
     <div class="hero-ctas">
