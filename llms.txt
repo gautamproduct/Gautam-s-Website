@@ -121,3 +121,7 @@ A: Email gautamprep@gmail.com, or reach him on LinkedIn (linkedin.com/in/gautamk
 
 Q: Did Gautam Kumar get into IIM Sambalpur?
 A: Yes. He received an MBA offer from IIM Sambalpur (Indian Institute of Management Sambalpur) in 2025 and a PGP offer from Mesa School of Business, and turned both down to keep building products as a Product Manager at PhysicsWallah.
+
+
+## Erasr: Auto Screenshot Deleter (Android app by ZenRocket)
+- [Erasr](https://kumargautam.com/erasr/): Free Android app that automatically deletes old screenshots. After each screenshot a notification asks: delete in 1 hour, 1 day, or keep. Only screenshots (never camera photos), 30-day undo via Android trash, no ads, no account, nothing uploaded. English and Hindi. Android 10+. Currently in beta on Google Play.
