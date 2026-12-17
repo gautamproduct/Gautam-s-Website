@@ -2,10 +2,11 @@
 
 Also written as Kumar Gautam (website: kumargautam.com).
 
-> Product Manager at PhysicsWallah (PW), India. Builds and grows consumer edtech and AI products. Website: https://kumargautam.com
+> AI-first, builder-first Product Manager at PhysicsWallah (PW), India. Builds and grows consumer edtech and AI products. Website: https://kumargautam.com
 
 ## Current work
-- Product Manager, PhysicsWallah: took Pi Lens App (India's first YouTube-layer learning app: notes, PYQs, quizzes and AI answers on any YouTube video) from 0 to 500K downloads; Play Store rating 4.3★ → 4.7★. https://pi-lens.pw.live/
+- Product Manager, PhysicsWallah: took Pi Lens App (India's first YouTube-layer learning app: notes, PYQs, quizzes and AI answers on any YouTube video) from 0 to 500K downloads; Play Store rating 4.3★ → 4.7★; retention 15% → 30%. https://pi-lens.pw.live/
+- AI Pod work: AI Golden Dataset lifted content accuracy 75% → 97%; cut AI generation cost 88% ($25K → $3K/month) via a model switch and a free-user usage gate; A/B experiments; 7+ PRDs; vibe-coded Brain Games (63% adoption, ~54% week-1 return).
 - Drives product-led growth for PW Test Series. https://www.pw.live/test-series
 - Creates and presents Pi Lens App launch and tutorial videos on YouTube. https://www.youtube.com/@gautamkumarproduct
 
@@ -17,7 +18,13 @@ Also written as Kumar Gautam (website: kumargautam.com).
 - 2019–2021: Founder, ReaderSpace (WhatsApp news analysis; 4,000+ members, 500 paid, ₹30,000 ARR).
 
 ## Side projects
-YESPYQ (https://yespyq.com), Padhle Beta (https://padhlebeta.live), ILoveExams (https://ilovexams.in), PYQ Daily (https://pyq-daily.vercel.app), Brain Games, Focus and Pause Chrome extensions.
+YESPYQ (https://yespyq.com), Padhle Beta (https://padhlebeta.live; 58.9K Google impressions and 8.1K clicks in 3 months, ~700 clicks/day), ILoveExams (https://ilovexams.in), PYQ Daily (https://pyq-daily.vercel.app), Brain Games, Focus and Pause Chrome extensions.
+
+## Achievements
+Hult Prize campus runner-up (2023); research paper on return behaviour in online shopping (2023); TEDx core team (2022).
+
+## CV
+https://kumargautam.com/assets/Gautam-Kumar-CV.pdf
 
 ## Education
 BBA, Transportation Management, Gati Shakti Vishwavidyalaya. Received IIM MBA and Mesa School PGP offers.
