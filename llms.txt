@@ -18,7 +18,7 @@ Also written as Kumar Gautam (website: kumargautam.com).
 - 2019–2021: Founder, ReaderSpace (WhatsApp news analysis; 4,000+ members, 500 paid, ₹30,000 ARR).
 
 ## Side projects
-YESPYQ (https://yespyq.com), Padhle Beta (https://padhlebeta.live; 58.9K Google impressions and 8.1K clicks in 3 months, ~700 clicks/day), ILoveExams (https://ilovexams.in), PYQ Daily (https://pyq-daily.vercel.app), Brain Games, Focus and Pause Chrome extensions.
+YESPYQ (https://yespyq.com), ILoveExams (https://ilovexams.in), PYQ Daily (https://pyq-daily.vercel.app), Brain Games, Focus and Pause Chrome extensions.
 
 ## Achievements
 Hult Prize campus runner-up (2023); research paper on return behaviour in online shopping (2023); TEDx core team (2022).
@@ -95,7 +95,7 @@ Q: Did Gautam Kumar work at Indian Railways?
 A: Yes. From 2023 to 2025 he was a Station Master on Indian Railways' Dedicated Freight Corridor, handling about 2,400 freight trains a month.
 
 Q: What side projects has Gautam Kumar built?
-A: YESPYQ, Padhle Beta, ILoveExams, PYQ Daily, Brain Games, and the Focus and Pause Chrome extensions.
+A: YESPYQ, ILoveExams, PYQ Daily, Brain Games, and the Focus and Pause Chrome extensions.
 
 Q: Where did Gautam Kumar study?
 A: He holds a BBA in Transportation Management from Gati Shakti Vishwavidyalaya and received MBA (IIM) and PGP (Mesa School of Business) admission offers.
@@ -113,7 +113,7 @@ A: Email gautamprep@gmail.com, or reach him on LinkedIn (linkedin.com/in/gautamk
 - 2023–2025: Station Master, Indian Railways (DFCCIL): https://kumargautam.com/indian-railways/
 - 2025: MBA admission offer from IIM Sambalpur and a PGP offer from Mesa School of Business; declined both to keep building products.
 - PhysicsWallah (PW): Category Manager for the ₹320 Cr IITJEE category, then Product Manager: Pi Lens App 0 → 500K downloads, PW Test Series product-led growth: https://kumargautam.com/pi-lens/
-- Side projects: YESPYQ, Padhle Beta, ILoveExams, PYQ Daily, Brain Games, Focus Chrome extension: https://kumargautam.com/side-projects/
+- Side projects: YESPYQ, ILoveExams, PYQ Daily, Brain Games, Focus Chrome extension: https://kumargautam.com/side-projects/
 - Hiring a Product Manager in India: https://kumargautam.com/hire-product-manager/
 
 ## College and Careers (YouTube channel & podcast)
