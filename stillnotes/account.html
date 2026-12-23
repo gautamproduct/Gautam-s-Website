@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your account | Stillnotes</title>
+<meta name="description" content="Manage your Stillnotes plan and cloud library.">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Your account | Stillnotes"><meta property="og:description" content="Manage your Stillnotes plan and cloud library."><meta property="og:type" content="website"><meta property="og:site_name" content="Stillnotes"><meta property="og:image" content="https://kumargautam.com/stillnotes/img/board-person.jpg"><meta property="og:image:alt" content="A lecture slide saved by Stillnotes with a note under it"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css">
+
+<script src="config.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<header class="site-head"><div class="wrap"><a class="brand" href="./"><img src="icon.png" alt="" width="30" height="30">Stillnotes</a>
+<nav aria-label="Main"><a href="./#features">Features</a><a href="./#pricing" data-cloud hidden>Pricing</a><a href="guides/">Guides</a><a href="account.html" data-cloud hidden>Sign in</a><a class="btn" href="stillnotes.zip" download>Download</a></nav></div></header>
+<main>
+<div class="wrap prose page">
+<h1>Your account</h1>
+<p data-local>Accounts are not switched on for this site. The extension works fully without one.</p>
+<p id="status" role="status"></p>
+<form id="login" hidden>
+  <input name="email" type="email" placeholder="Email" autocomplete="email" required>
+  <input name="password" type="password" placeholder="Password (8 or more characters)" minlength="8" autocomplete="current-password" required>
+  <button class="btn" value="login">Sign in</button><button value="signup">Create account</button>
+</form>
+<div id="in" hidden>
+  <p id="who"></p>
+  <p><span id="buy"><button class="btn" id="monthly">Pro monthly</button><button id="yearly">Pro yearly</button></span> <button id="cancel">Cancel subscription</button> <button id="logout">Sign out</button> <button id="erase">Delete account</button></p>
+  <h2>Cloud library</h2><div id="docs"></div>
+</div>
+<div id="view"></div>
+</div>
+<script src="account.js" defer></script>
+</main>
+<footer class="site-foot"><div class="wrap"><span>Stillnotes is independent and not affiliated with YouTube or Google.</span><nav aria-label="Footer"><a href="guides/">Guides</a><a href="privacy.html">Privacy</a><a href="https://github.com/gautamproduct/stillnotes">GitHub</a></nav></div></footer>
+</body>
+</html>
