@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kumargautam.com/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://kumargautam.com/assets/og-image.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://kumargautam.com/about/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -38,12 +38,12 @@
   </url>
   <url>
     <loc>https://kumargautam.com/entrepreneurship/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kumargautam.com/side-projects/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -53,7 +53,7 @@
   </url>
   <url>
     <loc>https://kumargautam.com/blog/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -113,17 +113,12 @@
   </url>
   <url>
     <loc>https://kumargautam.com/blog/readerspace-whatsapp-news-startup/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://kumargautam.com/blog/weekend-side-projects-vibe-coding/</loc>
-    <lastmod>2026-11-16</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://kumargautam.com/blog/yespyq-previous-year-questions/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -133,11 +128,11 @@
   </url>
   <url>
     <loc>https://kumargautam.com/hire-product-manager/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.9</priority>
   </url>
   <url><loc>https://kumargautam.com/college-and-careers/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
-  <url><loc>https://kumargautam.com/resume/</loc><lastmod>2026-11-16</lastmod><priority>0.9</priority></url>
+  <url><loc>https://kumargautam.com/resume/</loc><lastmod>2026-12-27</lastmod><priority>0.9</priority></url>
   <url><loc>https://kumargautam.com/product-case-studies/</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
   <url><loc>https://kumargautam.com/erasr/</loc><lastmod>2026-12-07</lastmod><priority>0.9</priority></url>
   <url><loc>https://kumargautam.com/erasr/privacy/</loc><lastmod>2026-12-07</lastmod><priority>0.3</priority></url>
