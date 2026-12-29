@@ -356,6 +356,8 @@
   .polaroid img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:3px}
   .polaroid span{display:block;font-family:var(--font-heading);font-style:italic;font-size:16px;color:#4a3830;text-align:center;padding:6px 4px 9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .polaroid{width:190px}
+  .polaroid img.cap-logo,.lb img.cap-logo{display:inline-block;width:1.05em;height:1.05em;aspect-ratio:1;max-width:none;max-height:none;margin:0;border-radius:22%;vertical-align:-.16em;box-shadow:none}
+  .polaroid span:has(.cap-logo){letter-spacing:-.02em}@media(max-width:779px){.polaroid span:has(.cap-logo){font-size:12.5px;padding:9px 0 11px}}
   @media(min-width:780px){.polaroid{width:240px}}
   .showcase .polaroid{animation:sway2 5s ease-in-out infinite}.showcase .polaroid:nth-child(even){animation-delay:-2.5s}
   @keyframes sway2{0%,100%{rotate:-2.5deg;translate:0 0}50%{rotate:2.5deg;translate:0 -8px}}
@@ -1015,7 +1017,7 @@
   // FACES -> Moments gallery. LENS/EXTRA are only used in the journey. Delete a line to remove a photo.
   var FACES=[
     ["04","me","Behind the wheel (not my car 😄)"],["46","me","Random me"],["45","me","Random me"],
-    ["15","me","With Harsha, co-founder of Swiggy"],["55","me","Foundation Day at work"],
+    ["15","me",'With Harsha, <img class="cap-logo" src="/assets/logos/swiggy.png" alt=""> Swiggy Co-Founder'],["55","me","Foundation Day at work"],
     ["60","me","Bikes are fun"],["61","me","Just me, off camera"],["62","me","Deep in thought 🤔"]
   ];
   var LENS=[["30","rail","Tejas Rajdhani"],["52","rail","Vande Bharat"],["59","rail","Officially joining the railway legacy"]];
@@ -1026,7 +1028,7 @@
 
   // ---------------- Lightbox ----------------
   var lb=document.getElementById('lb'),lbImg=lb.querySelector('img'),lbCap=lb.querySelector('.cap'),lbCount=lb.querySelector('.count'),list=[],cur=0;
-  function show(i){cur=(i+list.length)%list.length;var p=byId[list[cur]];lbImg.src=full(p[0]);lbCap.textContent=p[2];lbCount.textContent=(cur+1)+' / '+list.length;}
+  function show(i){cur=(i+list.length)%list.length;var p=byId[list[cur]];lbImg.src=full(p[0]);lbCap.innerHTML=p[2];lbCount.textContent=(cur+1)+' / '+list.length;}
   function openLB(ids,id){list=ids;lb.classList.add('open');document.body.style.overflow='hidden';show(Math.max(0,ids.indexOf(id)));}
   function closeLB(){lb.classList.remove('open');document.body.style.overflow='';}
   lb.querySelector('.x').onclick=closeLB;
